@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 259｜Classical Poem Manuscript: removes most of a photo and redraws the subject as a poetic, classical-feeling private manuscript in imperfect hand-drawn ink — naive, expressive monoline with varied weight, repeated searching strokes, broken or unclosed outlines and wrist wobble, one small anchor in vast white space with a few casual symbolic marks such as a broken circle, a plant line, stars or a horizon, on handmade paper with soft ink bleed, dry brush, chalky pigment and subtle grain, in muted time-worn colours of dusty rose, warm ivory, muted green, soft blue, pale gold and old-paper tones, plus one very short line in an irregular, hand-noted editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-259 or asks for naive ink manuscript, poetic minimal or wabi-sabi hand-drawn illustration from a photo.",
+  "skill_description": "XXD Panel 259｜Beige Fibre Paper · Searching Lines · Commonplace Book: removes most of a photo and redraws the subject as a poetic, classical-feeling private manuscript in imperfect hand-drawn ink — naive, expressive monoline with varied weight, repeated searching strokes, broken or unclosed outlines and wrist wobble, one small anchor in vast white space with a few casual symbolic marks such as a broken circle, a plant line, stars or a horizon, on handmade paper with soft ink bleed, dry brush, chalky pigment and subtle grain, in muted time-worn colours of dusty rose, warm ivory, muted green, soft blue, pale gold and old-paper tones, plus one very short line in an irregular, hand-noted editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-259 or asks for naive ink manuscript, poetic minimal or wabi-sabi hand-drawn illustration from a photo.",
   "short_description": "米黄纤维纸·重复找形线·私人摘抄本：把照片主体收成不完美墨线的古典诗稿，留白像私人手稿",
   "zh-CN": {
     "name": "米黄纤维纸·重复找形线·私人摘抄本",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Classical Poem Manuscript",
+    "name": "Beige Fibre Paper · Searching Lines · Commonplace Book",
+    "old_name": "Classical Poem Manuscript",
+    "open": "The outline breaks off halfway, and the crooked lines stay put. Dry, scratchy ink marks sit on coarse paper, with short phrases in the open spaces and a star, crescent or broken circle drifting nearby.",
+    "points": [
+      {
+        "title": "A crescent for a fold of cloth",
+        "text": "In the dark blue fabric image, the original photo shows only folds in the cloth. The finished image adds a thin, dark blue crescent in the upper right, so fine it nearly breaks. Cloth and moon have nothing to do with each other, yet together the folds start to look like ridgelines.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "The column falls apart; the words hold on",
+        "text": "Words in an image sometimes push against what you see. In the stone column image, the shaft has broken into a few floating vertical lines, while the words on the left say “Some things still stand.” The less solid the column looks, the more force that stubborn line has.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "Remember the prompt phrase “traces of searching for the form”. It refers to the overlapping fine lines left when the first sketch misses the mark and the artist carries on drawing. Ask for broken outlines and searching strokes instead of closed, even lines; pair them with coarse paper texture and dry-brush marks, and the image feels less stiff.",
+    "trick_prompt": "Beige coarse-fibre paper, an uneven ink line defining the subject, a partly broken outline, overlapping searching lines and dry-brush marks, a half circle or small star in the negative space, with a very short, fine phrase.",
+    "when": "A simple still-life photo: a statue, an old book, a leafy branch, or folded fabric.",
     "tagline": "Redraws your subject as a page of imperfect ink in a classical poem manuscript, as if from memory.",
     "look": "Most of the photo is removed; only a few clues that keep the subject's spirit remain, drawn in imperfect hand-drawn ink: the weight varies slightly, some parts are traced again and again as the hand searches for the form, and outlines may shift, break or stay open, showing the wobble of the wrist. The subject is small, off-centre or floating in vast white space, with only a few casual marks nearby such as a broken circle, a plant line, a scatter of stars or a horizon. The paper is handmade, the ink bleeds softly, with dry-brush strokes, chalky pigment and fine grain. Colours are muted and time-worn: dusty rose, warm ivory, muted green, soft blue, pale gold, old-paper tones. One very short line of small, hand-noted text goes with it.",
     "traits": ["Classical manuscript", "Naïve ink line", "Poetic white space", "Private notes", "Imperfect line", "Old-paper tones"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "古典の詩稿",
-    "tagline": "写真の主役を、不完全な墨線で描いた古典的な詩稿の一ページにします。何年もたってから記憶で描いた一瞬のように。",
+    "name": "生成りの繊維紙・探り描きの重ね線・抜き書き帳",
+    "old_name": "古典の詩稿",
+    "open": "輪郭は途中で途切れ、歪んだ線も消さずに残っています。ざらついた紙に乾いた墨線が走り、余白には短い言葉と、星や月、欠けた円が浮かびます。",
+    "points": [
+      {
+        "title": "布に月をひとつ",
+        "text": "深い青の布の絵では、元の写真に写っているのは布のしわだけです。ところが絵の右上には、今にも途切れそうな深い青の細い三日月が添えられています。布と月は本来関係のないものですが、並ぶと布のしわが山の稜線に見えてきます。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "柱は崩れても、言葉は立つ",
+        "text": "絵の中の言葉が、画面と食い違うことがあります。石柱の柱頭が描かれた絵では、柱身は何本かの宙に浮いた縦線にほどけていますが、左側には「Some things still stand.」（今も立ち続けるものがある）とあります。柱が頼りなく描かれるほど、この言葉が踏ん張っている感じが強まります。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "プロンプトにある「形を探る線の跡」を覚えておきましょう。これは、下描きの線がずれたり、思わず描き足したりした重なりの細線を指します。輪郭を均一につなげず、途切れた輪郭と形を探る筆跡に、ざらついた紙目とドライブラシを合わせると、絵が硬くなりません。",
+    "trick_prompt": "生成り色の粗い繊維紙を背景に、不均一な墨線で主役を描く。輪郭を部分的に途切れさせ、形を探る重ね線とドライブラシを残す。余白に半円か小さな星を添え、ごく細い短文を入れる。",
+    "when": "シンプルな静物写真に向いています。彫像、古い本、葉のついた枝、またはしわのある布などです。",
+    "tagline": "写真の主役を、古典詩の草稿の一ページのように、完璧ではない墨線で描き直します。何年もたってから、記憶をたどって描いた一瞬のようです。",
     "look": "写真の情報の大半を消し、主役の精神を保ついくつかの手がかりだけを、不完全な手描きの墨線で描きます。太さはわずかに揺れ、ところどころ何度もなぞって形を探り、輪郭はずれたり、切れたり、閉じなかったりして、手首の不安定さが見えます。主役は小さく、中心からずれたり広い余白に浮かんだりし、そばには欠けた円、植物の線、星、水平線など、何気なく残したような印がいくつかあるだけです。紙は手漉きで、墨はやわらかくにじみ、かすれた筆跡、粉っぽい顔料、細かな粒子があります。色は彩度が低く、時を経たような色：ダスティローズ、温かいアイボリー、くすんだ緑、やわらかな青、淡い金、古紙の色。個人的なメモのような、ごく短い一行を小さく添えます。",
-    "traits": ["古典の詩稿", "素朴な墨線", "詩的な余白", "個人的な手稿", "不完全な線", "古紙の色"],
+    "traits": ["古典詩の草稿", "素朴な墨線", "詩情を感じる余白", "個人的な手稿", "不完全な線", "古びた紙の色調"],
     "good": [
       "古典的、象徴的な雰囲気のある主役：彫像、鹿、オリーブの木、横顔",
       "静かで物思いにふける瞬間：一人で座る人、月の下の屋根、枝にとまる鳥",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "고전 시 원고",
-    "tagline": "사진 속 주인공을 불완전한 먹선으로 그린 고전 시 원고 한 장으로 바꿉니다. 오랜 뒤 기억으로 다시 그린 한순간처럼.",
+    "name": "미색 섬유지 · 형태를 찾아가는 겹선 · 나만의 필사 노트",
+    "old_name": "고전 시 원고",
+    "open": "윤곽선은 그리다 말고 끊기고, 삐뚤어진 선도 지우지 않아요. 거친 종이 위에 마른 잉크 선이 남고, 빈 곳에는 짧은 문장이 들어가요. 별이나 달, 끊어진 원도 떠 있어요.",
+    "points": [
+      {
+        "title": "천 조각에 달을 걸어 두기",
+        "text": "짙은 파란 천 그림은 원본 사진에 천의 주름만 있어요. 완성된 그림은 오른쪽 위에 짙은 파란색 초승달을 더했는데, 선이 너무 가늘어 거의 끊어질 듯해요. 천과 달은 원래 아무 상관이 없지만, 한데 놓이자 천 주름이 산등성이처럼 보여요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "기둥은 흩어지고, 글은 버텨요",
+        "text": "그림 속 글은 때로 화면과 정반대의 말을 해요. 돌기둥 꼭대기가 나온 그림에서는 기둥 몸통이 허공에 뜬 세로선 몇 줄로 흩어졌는데, 왼쪽에는 'Some things still stand.'(어떤 것들은 여전히 서 있다)라고 적혀 있어요. 기둥을 더 흐릿하게 그릴수록, 이 문구는 오히려 더 힘을 얻어요.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "프롬프트에 있는 '형태를 찾아가는 흔적'을 기억해 두세요. 처음 선을 그릴 때 자리가 맞지 않아 겹쳐 그리며 덧대는 가는 선을 가리켜요. 매끈하고 고르게 이어진 윤곽선을 요구하는 대신, 끊어진 윤곽과 형태를 찾아가는 흔적을 적어 보세요. 거친 종이 결에 드라이 브러시 터치를 더하면 그림이 딱딱해지지 않아요.",
+    "trick_prompt": "미색의 거친 섬유 종이 바탕, 고르지 않은 잉크 선으로 주인공을 그리고 윤곽을 부분적으로 끊기게 표현, 형태를 찾아가는 겹선과 마른 붓으로 문지른 자국 유지, 여백에 반원이나 작은 별 추가, 아주 가늘고 짧은 문장 곁들이기.",
+    "when": "단순한 정물 사진에 잘 어울려요. 조각상 하나, 낡은 책 한 권, 잎이 달린 가지 하나, 주름진 천 같은 것들이요.",
+    "tagline": "사진 속 대상을 고전 시 원고 한 페이지에 완벽하지 않은 먹선으로 그려요. 예술가가 여러 해 뒤 기억을 더듬어 그린 순간처럼 보여요.",
     "look": "사진의 정보 대부분을 지우고 주인공의 정신을 지키는 몇 가지 단서만 남겨 불완전한 손그림 먹선으로 그립니다. 굵기가 조금씩 달라지고, 곳곳에서 여러 번 덧그리며 형태를 찾고, 윤곽은 어긋나거나 끊기거나 닫히지 않아 손목의 흔들림이 보입니다. 주인공은 작게, 중심에서 벗어나거나 넓은 여백에 떠 있고, 옆에는 끊긴 원, 식물 선, 별, 수평선처럼 무심히 남긴 듯한 표시가 몇 개뿐입니다. 종이는 수제 종이이고 먹이 부드럽게 번지며, 마른 붓 자국과 가루 같은 안료, 미세한 입자가 있습니다. 색은 채도가 낮고 시간이 묻어 있습니다: 더스티 로즈, 따뜻한 아이보리, 탁한 초록, 부드러운 파랑, 옅은 금색, 오래된 종이색. 개인 메모 같은 아주 짧은 한 줄을 작게 곁들입니다.",
-    "traits": ["고전 시 원고", "천진한 먹선", "시적인 여백", "개인 원고", "불완전한 선", "오래된 종이색"],
+    "traits": ["고전 시 원고지", "투박한 먹선", "시적 여백", "사적인 원고", "불완전한 선", "낡은 종이색"],
     "good": [
       "고전적이거나 상징적인 느낌의 주인공: 조각상, 사슴, 올리브 나무, 옆얼굴",
       "조용히 생각에 잠기게 하는 순간: 혼자 앉은 사람, 달 아래 지붕, 가지에 앉은 새",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "مخطوطة شعرية كلاسيكية",
-    "tagline": "يرسم عنصر صورتك صفحةً من مخطوطة شعرية كلاسيكية بحبر غير متقن، كأن فناناً أعاد رسمها من الذاكرة بعد سنوات.",
+    "name": "ورق ليفي مصفرّ · خطوط البحث عن الشكل · دفتر اقتباسات شخصي",
+    "old_name": "مخطوطة شعرية كلاسيكية",
+    "open": "تتوقف حدود الرسم في منتصفها، ولا تُمحى الخطوط المعوجّة. يبقى الحبر الجاف على الورق الخشن، وتملأ الفراغات عبارات قصيرة، مع نجوم أو هلال أو دائرة غير مكتملة.",
+    "points": [
+      {
+        "title": "هلال على قطعة قماش",
+        "text": "في صورة القماش الأزرق الداكن، لا تظهر في الصورة الأصلية سوى ثنيات النسيج. لكن الرسم يضيف هلالاً أزرق داكناً رفيعاً يكاد ينقطع في أعلى اليمين. لا صلة بين القماش والهلال، لكنهما معاً يجعلان ثنيات القماش تبدو كأنها حواف جبال.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "العمود يتفكك والكلمات تصرّ",
+        "text": "أحياناً تعاكس الكلمات ما في الصورة. في صورة قمة العمود الحجري، يتفكك جسم العمود إلى بضعة خطوط رأسية معلّقة في الهواء، وعلى اليسار عبارة «Some things still stand.»، أي «ما زالت بعض الأشياء صامدة». كلما بدا العمود أكثر ضبابية، ازدادت هذه العبارة قوةً.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "تذكّر عبارة الموجّه «آثار البحث عن الشكل». فهي تصف الخطوط المتداخلة الناتجة عن عدم دقة الرسم الأولي وإضافة خطوط تصحيحية عفوية. عند الكتابة، لا تطلب خطوطاً مغلقة ومتساوية؛ اكتب حدوداً متقطعة وآثار البحث عن الشكل، ثم أضف نسيج الورق الخشن والفرك الجاف، فتبدو الصورة أقل جموداً.",
+    "trick_prompt": "ورق خشن ليفي بلون أصفر باهت، ارسم الشكل الرئيسي بخطوط حبر غير متساوية، واجعل أجزاء من حدوده متقطعة، مع الإبقاء على خطوط البحث المتداخلة والفرك الجاف، أضف نصف دائرة أو نجمة صغيرة في المساحة الفارغة، وأرفقها بعبارة قصيرة شديدة الرقة.",
+    "when": "صور أشياء ساكنة وبسيطة: تمثال، أو كتاب قديم، أو غصن يحمل أوراقاً، أو قطعة قماش ذات طيات.",
+    "tagline": "يحوّل موضوع الصورة إلى صفحة من مخطوطة شعرية كلاسيكية بخطوط حبر غير متساوية، كأن فناناً استعاد لحظةً ورسمها من الذاكرة بعد سنوات.",
     "look": "يُحذف معظم ما في الصورة، ولا يبقى إلا بضع إشارات تحفظ روح العنصر، تُرسم بحبر يدوي غير متقن: يتفاوت سُمك الخط قليلاً، وتُعاد بعض المواضع مرة بعد مرة واليد تبحث عن الشكل، وقد تنزاح الحدود أو تنقطع أو تبقى مفتوحة فيظهر اهتزاز المعصم. العنصر صغير، بعيد عن المركز أو معلّق في فراغ أبيض شاسع، ولا يجاوره إلا بضع علامات عابرة كدائرة ناقصة أو خط نبتة أو نجوم متناثرة أو خط أفق. الورق مصنوع يدوياً، والحبر ينتشر بلطف، مع ضربات فرشاة جافة وصبغة طباشيرية وحبيبات دقيقة. الألوان خافتة كأن الزمن مرّ عليها: وردي مغبرّ، عاجي دافئ، أخضر باهت، أزرق ناعم، ذهبي فاتح، لون الورق القديم. ويرافقه سطر قصير جداً بخط صغير كملاحظة شخصية.",
-    "traits": ["مخطوطة كلاسيكية", "خط حبر فطري", "فراغ شعري", "ملاحظات شخصية", "خط غير متقن", "ألوان الورق القديم"],
+    "traits": ["مخطوطة شعرية كلاسيكية", "خطوط حبر بسيطة", "فراغات شاعرية", "مخطوطة شخصية", "خطوط غير متساوية", "درجات لون الورق المعتّق"],
     "good": [
       "عناصر ذات طابع كلاسيكي أو رمزي: تمثال، غزال، شجرة زيتون، وجه من الجانب",
       "لحظات هادئة تدعو إلى التأمل: شخص يجلس وحده، سطح تحت القمر، طائر على غصن",

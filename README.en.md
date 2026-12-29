@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 259｜Classical Poem Manuscript
+# XXD Panel 259｜Beige Fibre Paper · Searching Lines · Commonplace Book
 
 **Redraws your subject as a page of imperfect ink in a classical poem manuscript, as if from memory.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The outline breaks off halfway, and the crooked lines stay put. Dry, scratchy ink marks sit on coarse paper, with short phrases in the open spaces and a star, crescent or broken circle drifting nearby.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="A crescent for a fold of cloth"><br><strong>A crescent for a fold of cloth</strong><br>In the dark blue fabric image, the original photo shows only folds in the cloth. The finished image adds a thin, dark blue crescent in the upper right, so fine it nearly breaks. Cloth and moon have nothing to do with each other, yet together the folds start to look like ridgelines.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="The column falls apart; the words hold on"><br><strong>The column falls apart; the words hold on</strong><br>Words in an image sometimes push against what you see. In the stone column image, the shaft has broken into a few floating vertical lines, while the words on the left say “Some things still stand.” The less solid the column looks, the more force that stubborn line has.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Remember the prompt phrase “traces of searching for the form”. It refers to the overlapping fine lines left when the first sketch misses the mark and the artist carries on drawing. Ask for broken outlines and searching strokes instead of closed, even lines; pair them with coarse paper texture and dry-brush marks, and the image feels less stiff.
+
+Copy this line:
+
+> Beige coarse-fibre paper, an uneven ink line defining the subject, a partly broken outline, overlapping searching lines and dry-brush marks, a half circle or small star in the negative space, with a very short, fine phrase.
+
+**When to use it:** A simple still-life photo: a statue, an old book, a leafy branch, or folded fabric.
+
+**Formerly:** Classical Poem Manuscript<br>**Keywords:** Classical manuscript · Naïve ink line · Poetic white space · Private notes · Imperfect line · Old-paper tones
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 259 prompt.
 
-- **What it looks like:** Most of the photo is removed; only a few clues that keep the subject's spirit remain, drawn in imperfect hand-drawn ink: the weight varies slightly, some parts are traced again and again as the hand searches for the form, and outlines may shift, break or stay open, showing the wobble of the wrist. The subject is small, off-centre or floating in vast white space, with only a few casual marks nearby such as a broken circle, a plant line, a scatter of stars or a horizon. The paper is handmade, the ink bleeds softly, with dry-brush strokes, chalky pigment and fine grain. Colours are muted and time-worn: dusty rose, warm ivory, muted green, soft blue, pale gold, old-paper tones. One very short line of small, hand-noted text goes with it.
-- **Keywords:** Classical manuscript · Naïve ink line · Poetic white space · Private notes · Imperfect line · Old-paper tones
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
